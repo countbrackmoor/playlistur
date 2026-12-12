@@ -4,6 +4,14 @@ YouTube playlist builder. No-API URL approach. Repo: `countbrackmoor/playlistur`
 
 ---
 
+## 2026-12-12 — Custom app icon
+
+### Added
+- **Custom icon** for the browser tab and the iPhone Home Screen: red play button over a fading queue of rows (it had no icon before). Files: `icons/icon.svg` (source), `icons/apple-touch-icon.png` (180), `icons/icon-192.png`, `icons/icon-512.png`. `index.html` links `icons/icon.svg` and `icons/apple-touch-icon.png`.
+
+### Notes
+- iOS takes the Home Screen icon only when the shortcut is added. If one already exists, remove it and add it again.
+
 ## 2026-06-21 — Changelog established
 
 ### Added

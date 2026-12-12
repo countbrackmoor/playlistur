@@ -43,3 +43,7 @@ The **API Mode** tab (marked WIP) is a placeholder for a future OAuth-authentica
 ## Part of gorgon.live
 
 Playlistur is one of several self-contained tools hosted at [gorgon.live](https://gorgon.live). All tools are pure HTML/CSS/JS with no external data dependencies.
+
+## Icon
+
+`icons/icon.svg` is the source (red play button over a fading queue of rows). The PNGs are renders of it: `apple-touch-icon.png` (180, iPhone Home Screen), `icon-192.png` and `icon-512.png`. Re-render them when the SVG changes.
